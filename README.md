@@ -3,10 +3,10 @@
 An Excel dashboard analyzing sales performance using PivotTables and interactive slicers.
 
 ## What it covers
-- **KPIs**: Revenue, COGS, Profit, and Customer count
+- **KPIs**: Revenue, Cost of Goods Sold, Profit, and Customer count
 - **Profit by Product** — identifies the most profitable products
 - **Revenue by Sales Rep** — surfaces top-performing sales reps
-- **COGS by City** — highlights cost differences across regions
+- **Cost of Gods Sold by City** — highlights cost differences across regions
 - **Monthly Customer Trends** — flags the weakest-performing month
 
 ## Features
